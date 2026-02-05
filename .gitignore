@@ -1,0 +1,35 @@
+# 실행 파일
+*.exe
+*.out
+*.app
+
+# 오브젝트 파일
+*.o
+*.obj
+
+# 데이터베이스 파일
+*.db
+*.sqlite
+*.sqlite3
+
+# 임시 파일
+*.tmp
+*.temp
+nul
+
+# 디버그 파일
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# IDE 설정
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS 관련
+.DS_Store
+Thumbs.db
